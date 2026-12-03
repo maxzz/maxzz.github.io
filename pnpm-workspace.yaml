@@ -1,6 +1,13 @@
 packages:
   - packages/*
 
+# vite-plugin-image-presets@0.3.5 publishes peers @types/node@^22 and
+# vite@npm:@voidzero-dev/vite-plus-core@latest. The installed versions are correct.
+peerDependencyRules:
+  allowedVersions:
+    "vite-plugin-image-presets>vite": "8"
+    "vite-plugin-image-presets>@types/node": "26"
+
 # version 10.28.1
 onlyBuiltDependencies:
   - '@parcel/watcher'
