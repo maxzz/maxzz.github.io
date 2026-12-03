@@ -101,7 +101,7 @@ function thumbnailImagePresets(): PluginOption {
         thumbnail: widthPreset({
             className: 'img thumb',
             loading: 'lazy',
-            widths: [128],
+            widths: [512],
 
             //height: 190, // avoid layout shift
             //baseWidth: 48,
