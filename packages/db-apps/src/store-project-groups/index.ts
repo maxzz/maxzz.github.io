@@ -9,6 +9,7 @@ import { projectsWhatif } from "./6-defs-what-if";
 import { projectsUiLibs } from "./7-ui-libs";
 import { projectsTemplates } from "./8-templates";
 import { projectsVisualization } from "./a-visualization";
+import { projectsGames } from "./b-games";
 
 export const sections: SectionType[] = [
     {
@@ -50,5 +51,9 @@ export const sections: SectionType[] = [
     {
         name: 'What if...',
         projects: projectsWhatif,
+    },
+    {
+        name: 'Games',
+        projects: projectsGames,
     },
 ];
