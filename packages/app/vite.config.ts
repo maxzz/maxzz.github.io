@@ -31,6 +31,7 @@ export default (() => defineConfig({
                 codeSplitting: {
                     groups: [
                         {
+                            debugName: 'vendorChunkName',
                             name: vendorChunkName,
                             test: /[\\/]node_modules[\\/]/,
                         },
