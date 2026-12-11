@@ -30,6 +30,16 @@ export const projectsGames: ProjectType[] = [
         urlDemo: "https://github.com/maxzz/assets-gen-skills-120826", // no demo
         urlPreview: images.assetsGenSkills,
         localPath: "C:/y/w/2-web/4-games/assets-gen-skills-120826",
-        stack: ['pixijs', 'ts'],
+        stack: ['skills', 'ts'],
+    },
+    {
+        primary: 'games',
+        id: "121026-characters",
+        description: "Test characters generation skill",
+        urlGithub: "https://github.com/maxzz/121026-characters",
+        urlDemo: "https://github.com/maxzz/121026-characters", // no demo
+        urlPreview: images.characters121026,
+        localPath: "C:/y/w/2-web/4-games/121026-characters",
+        stack: ['skills'],
     },
 ];
