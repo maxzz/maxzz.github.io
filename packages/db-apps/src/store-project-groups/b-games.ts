@@ -25,11 +25,21 @@ export const projectsGames: ProjectType[] = [
     {
         primary: 'games',
         id: "assets-gen-skills-120826",
-        description: "The Forsaken Cathedral is a 2D pixel art adventure game built with PixiJS and TypeScript.",
+        description: "Character sprite sheet generation",
         urlGithub: "https://github.com/maxzz/assets-gen-skills-120826",
         urlDemo: "https://github.com/maxzz/assets-gen-skills-120826", // no demo
         urlPreview: images.assetsGenSkills,
         localPath: "C:/y/w/2-web/4-games/assets-gen-skills-120826",
+        stack: ['skills', 'ts'],
+    },
+    {
+        primary: 'games',
+        id: "assets-gen-skills-121226",
+        description: "Character sprite sheet generation",
+        urlGithub: "https://github.com/maxzz/assets-gen-skills-121226",
+        urlDemo: "https://github.com/maxzz/assets-gen-skills-121226", // no demo
+        urlPreview: images.assetsGenSkills,
+        localPath: "C:/y/w/2-web/4-games/assets-gen-skills-121226",
         stack: ['skills', 'ts'],
     },
     {
@@ -40,6 +50,6 @@ export const projectsGames: ProjectType[] = [
         urlDemo: "https://github.com/maxzz/121026-characters", // no demo
         urlPreview: images.characters121026,
         localPath: "C:/y/w/2-web/4-games/121026-characters",
-        stack: ['skills'],
+        stack: ['skills', 'tests'],
     },
 ];
