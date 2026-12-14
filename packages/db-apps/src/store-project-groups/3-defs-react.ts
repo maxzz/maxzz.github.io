@@ -41,6 +41,16 @@ export const projectsUx: ProjectType[] = [
     },
     {
         primary: 'UX',
+        id: "webpan",
+        description: "WebP, Gif animations viewer",
+        urlGithub: "https://github.com/maxzz/webpan",
+        urlDemo: "https://maxzz.github.io/webpan",
+        urlPreview: images.webpan,
+        localPath: "C:/y/w/2-web/0-stack/2-editors/webpan",
+        stack: ['ts', 'shadcn', 'tw'],
+    },
+    {
+        primary: 'UX',
         id: "quadratic-curves",
         description: "Quadratic curves experiments.",
         urlGithub: "https://github.com/maxzz/quadratic-curves",
