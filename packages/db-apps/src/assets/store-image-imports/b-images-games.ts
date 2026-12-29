@@ -5,6 +5,7 @@ import characters121026 from "../pages/b-games/20261210-121026-characters.png?pr
 import forsakenCathedral121426 from "../pages/b-games/20261214-forsaken-cathedral.png?preset=thumbnail";
 import forsakenCathedral121526 from "../pages/b-games/20261215-forsaken-cathedral.png?preset=thumbnail";
 import game20261227DiceBound from "../pages/b-games/20261227-dice-bound.png?preset=thumbnail";
+import game20261228Aftermath from "../pages/b-games/20261228-after-math.png?preset=thumbnail";
 
 export {
     forsakenCathedral,
@@ -13,4 +14,5 @@ export {
     forsakenCathedral121426,
     forsakenCathedral121526,
     game20261227DiceBound,
+    game20261228Aftermath,
 };
