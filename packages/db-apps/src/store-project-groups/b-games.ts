@@ -72,4 +72,14 @@ export const projectsGames: ProjectType[] = [
         localPath: "C:/y/w/2-web/4-games/121026-characters",
         stack: ['skills', 'tests'],
     },
+    {
+        primary: 'games',
+        id: "game-20261227-dicebound",
+        description: "Test characters generation skill",
+        urlGithub: "https://github.com/maxzz/game-20261227-dicebound",
+        urlDemo: "https://github.com/maxzz/game-20261227-dicebound", // no demo
+        urlPreview: images.game20261227DiceBound,
+        localPath: "C:/y/w/2-web/4-games/game-20261227-dicebound",
+        stack: ['ts', 'ws'],
+    },
 ];
