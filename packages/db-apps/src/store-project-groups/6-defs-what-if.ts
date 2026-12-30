@@ -22,4 +22,14 @@ export const projectsWhatif: ProjectType[] = [
         localPath: "C:/y/w/2-web/0-dp/utils/whatjsx-1",
         stack: ['react'],
     },
+    {
+        primary: 'whatif',
+        id: "agent-skills",
+        description: "Agent skills",
+        urlGithub: "https://github.com/maxzz/agent-skills",
+        urlDemo: "https://github.com/maxzz/agent-skills", // no demo
+        urlPreview: images.npm25,
+        localPath: "C:/y/w/2-web/6-utils/agent-skills",
+        stack: ['ai', 'skills'],
+    },
 ];
