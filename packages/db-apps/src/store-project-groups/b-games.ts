@@ -85,11 +85,21 @@ export const projectsGames: ProjectType[] = [
     {
         primary: 'games',
         id: "game-20261228-aftermath",
-        description: "Test characters generation skill",
+        description: "A single-player tactical dice game (initial version)",
         urlGithub: "https://github.com/maxzz/game-20261228-aftermath",
-        urlDemo: "https://github.com/maxzz/game-20261228-aftermath", // no demo
+        urlDemo: "https://maxzz.github.io/game-20261228-aftermath/",
         urlPreview: images.game20261228Aftermath,
         localPath: "C:/y/w/2-web/4-games/game-20261228-aftermath",
+        stack: ['pixijs', 'ts'],
+    },
+    {
+        primary: 'games',
+        id: "game-20261229-aftermath",
+        description: "A single-player tactical dice game (second version)",
+        urlGithub: "https://github.com/maxzz/game-20261229-aftermath",
+        urlDemo: "https://maxzz.github.io/game-20261229-aftermath/",
+        urlPreview: images.game20261228Aftermath,
+        localPath: "C:/y/w/2-web/4-games/game-20261229-aftermath",
         stack: ['pixijs', 'ts'],
     },
 ];
