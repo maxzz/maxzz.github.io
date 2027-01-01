@@ -1,6 +1,7 @@
 import { useAtom, useAtomValue } from "jotai";
-import { sectionOpenAtoms, ShowType, uiOptionsAtoms } from "@/store/store";
-import { type SectionType, sections } from "@maxzz/db-apps";
+import { ShowType, uiOptionsAtoms } from "@/store/store";
+import { type SectionType } from "@maxzz/db-apps";
+import { filteredSectionsAtom, SearchNoResults, visibleSectionOpenAtom } from "../../5-search";
 import { UIAccordion } from "@/components/ui/local-ui/ui-accordion";
 import { UIArrow } from "@/components/ui/local-ui/ui-accordion-arrow";
 import { Repos_AsGrid } from "./2-1-project-item-grid";
@@ -9,20 +10,23 @@ import { CubeAnimationDemo } from "../8-1-cube-animation";
 import { TimelineExample } from "../8-2-demo-timeline/TimelineExample";
 
 export function Section2_Main() {
+    const filteredSections = useAtomValue(filteredSectionsAtom);
     return (<>
         {/* <CubeAnimationDemo />
         <TimelineExample /> */}
 
-        {sections.map(
-            (section, idx) => (
-                <ReposGroup section={section} key={idx} />
+        {filteredSections.map(
+            (section) => (
+                <ReposGroup section={section} key={section.name} />
             )
         )}
+
+        {!filteredSections.length && <SearchNoResults />}
     </>);
 }
 
 function ReposGroup({ section }: { section: SectionType; }) {
-    const sectionOpen = useAtomValue(sectionOpenAtoms(section.name));
+    const sectionOpen = useAtomValue(visibleSectionOpenAtom(section.name));
     const showType = useAtomValue(uiOptionsAtoms.showTypeAtom);
     return (
         <div className="px-4 w-full max-w-384 grid grid-rows-[auto_minmax(0,1fr)]">
@@ -39,9 +43,9 @@ function ReposGroup({ section }: { section: SectionType; }) {
 }
 
 function GroupTitleButton({ section }: { section: SectionType; }) {
-    const [sectionOpen, setSectionOpen] = useAtom(sectionOpenAtoms(section.name));
+    const [sectionOpen, toggleSectionOpen] = useAtom(visibleSectionOpenAtom(section.name));
     return (
-        <div className={buttonClasses} onClick={() => setSectionOpen((v) => !v)}>
+        <div className={buttonClasses} onClick={() => toggleSectionOpen()}>
             <div className="left-t w-max leading-5">
                 {section.name}
             </div>

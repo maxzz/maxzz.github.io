@@ -19,6 +19,7 @@ const STORAGE_KEY = 'maxzz-io-01';
 type Store = {
     uiOptions: UIOptions;
     openSections: Record<string, boolean>;
+    searchText: string;
 };
 
 function loadInitialData(): Store {
@@ -27,6 +28,7 @@ function loadInitialData(): Store {
             showType: ShowType.list,
         },
         openSections: {},
+        searchText: '',
     };
 
     const s = localStorage.getItem(STORAGE_KEY);
@@ -49,6 +51,7 @@ const saveDebounced = debounce(function _save(get: Getter) {
             showType: get(uiOptionsAtoms.showTypeAtom),
         },
         openSections: sectionOpenAtoms.getValues(get),
+        searchText: get(searchTextAtom),
     };
     localStorage.setItem(STORAGE_KEY, JSON.stringify(newStore));
 }, 1000);
@@ -64,3 +67,5 @@ export const sectionOpenAtoms = atomsFamily<boolean>(initialData.openSections, f
 export const uiOptionsAtoms: Atomize<UIOptions> = {
     showTypeAtom: atomWithCallback(initialData.uiOptions.showType, save),
 };
+
+export const searchTextAtom = atomWithCallback<string>(initialData.searchText, save);

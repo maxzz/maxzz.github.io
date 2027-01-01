@@ -8,7 +8,7 @@ export function Repos_AsGrid({ section }: { section: SectionType; }) {
         <div className="grid grid-cols-[repeat(auto-fill,minmax(250px,1fr))] auto-rows-[minmax(150px,1fr)] gap-2">
             {section.projects.map(
                 (project, idx) => (
-                    <Item project={project} key={idx} />
+                    <Item project={project} key={`${project.id}-${idx}`} />
                 )
             )}
         </div>
