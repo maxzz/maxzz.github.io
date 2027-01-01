@@ -3,12 +3,13 @@ import { IntroTitleAnimationSpring } from "./2-1-title-animation-spring";
 import { IntroTitleAnimationMotion } from "./2-2-title-animation-motion";
 import { UIViewSelector } from "@/components/ui/local-ui/ui-view-selector";
 import { Stars } from "@/components/ui/icons/icon-star";
+import { SearchBar } from "../5-search";
 import { rerenderAtom } from "./8-atoms";
 
 export function Section1_Header() {
     const [foo, setFoo] = useAtom(rerenderAtom);
     return (
-        <header className="p-4 text-xl bg-black shadow-xs shadow-slate-700 flex items-center justify-between">
+        <header className="p-4 text-xl bg-black shadow-xs shadow-slate-700 flex flex-wrap lg:flex-nowrap items-center justify-between gap-x-4 gap-y-3">
 
             {/* <ButtonRerender foo={foo} setFoo={setFoo} /> */}
 
@@ -17,6 +18,8 @@ export function Section1_Header() {
 
             {/* {foo ? <IntroTitleAnimationSpring /> : <DummyText />} */}
             {/* {foo ? <IntroTitleAnimationMotion /> : <DummyText />} */}
+
+            <SearchBar className="order-last lg:order-none basis-full lg:basis-0 lg:grow lg:max-w-md" />
 
             <div className="relative">
                 <UIViewSelector />
