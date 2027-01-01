@@ -34,12 +34,22 @@ export const projectsGames: ProjectType[] = [
     },
     {
         primary: 'games',
-        id: "game-the-forsaken-cathedral-121526",
+        id: "game-the-forsaken-cathedral-121526 (temp)",
         description: "The Forsaken Cathedral is a 2D pixel art adventure game built with PixiJS and TypeScript.",
         urlGithub: "https://github.com/maxzz/game-the-forsaken-cathedral-121526",
         urlDemo: "https://maxzz.github.io/game-the-forsaken-cathedral-121526",
         urlPreview: images.forsakenCathedral121526,
         localPath: "C:/y/w/2-web/4-games/game-the-forsaken-cathedral-121526",
+        stack: ['pixijs', 'ts'],
+    },
+    {
+        primary: 'games',
+        id: "game-the-forsaken-cathedral-121626",
+        description: "The Forsaken Cathedral is a 2D pixel art adventure game built with PixiJS and TypeScript.",
+        urlGithub: "https://github.com/maxzz/game-the-forsaken-cathedral-121626",
+        urlDemo: "https://maxzz.github.io/game-the-forsaken-cathedral-121626",
+        urlPreview: images.forsakenCathedral121526,
+        localPath: "C:/y/w/2-web/4-games/game-the-forsaken-cathedral-121626",
         stack: ['pixijs', 'ts'],
     },
     {
