@@ -19,9 +19,9 @@ function Item({ project }: { project: ProjectType; }) {
     const { id, description, } = project;
     return (
         <section className="flex flex-col">
-            <RepoNameList name={id} />
+            <RepoNameList className="ml-1.5 text-[0.6rem] text-sky-200!" name={id} />
 
-            <div className="flex-1 p-4 text-slate-400 bg-slate-800 rounded-sm grid grid-rows-[1fr_auto] grid-cols-[1fr_auto] gap-x-4 gap-y-2">
+            <div className="flex-1 p-4 text-slate-400 bg-slate-800 rounded-xl border border-slate-700/70 grid grid-rows-[1fr_auto] grid-cols-[1fr_auto] gap-x-4 gap-y-2">
                 <div className=" min-w-0 text-sm overflow-auto">
                     {description}
                 </div>

@@ -12,7 +12,7 @@ export function RepoNameGrid({ name, className, ...rest }: { name: string; } & H
 
 export function RepoNameList({ name, className, ...rest }: { name: string; } & HTMLAttributes<HTMLDivElement>) {
     return (
-        <div className={classNames("pb-1 text-sm text-slate-300 uppercase whitespace-nowrap", className)} {...rest}>
+        <div className={classNames("pb-1 text-xs text-slate-300 uppercase whitespace-nowrap", className)} {...rest}>
             {name}
         </div>
     );
