@@ -1,5 +1,5 @@
 import { useAtomValue } from "jotai";
-import { searchTextAtom } from "./8-search-atoms";
+import { searchTextAtom } from "@/store/store";
 
 export function SearchNoResults() {
     const searchText = useAtomValue(searchTextAtom);

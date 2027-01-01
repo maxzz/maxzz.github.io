@@ -2,7 +2,8 @@ import { type KeyboardEvent, useRef } from "react";
 import { useAtom, useSetAtom } from "jotai";
 import { SearchIcon, XIcon } from "lucide-react";
 import { classNames } from "@/utils";
-import { clearSearchAtom, searchTextAtom } from "./8-search-atoms";
+import { searchTextAtom } from "@/store/store";
+import { clearSearchAtom } from "./8-search-atoms";
 
 export function SearchBar({ className }: { className?: string; }) {
     const [searchText, setSearchText] = useAtom(searchTextAtom);

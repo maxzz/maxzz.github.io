@@ -1,14 +1,8 @@
 import { atom, type PrimitiveAtom, type WritableAtom } from "jotai";
-import { atomWithStorage } from "jotai/utils";
 import { type ProjectType, type SectionType, sections } from "@maxzz/db-apps";
-import { sectionOpenAtoms } from "@/store/store";
+import { searchTextAtom, sectionOpenAtoms } from "@/store/store";
 
 // Search text
-
-const STORAGE_KEY = 'maxzz-io-01-search';
-
-/** Persistent search text. `getOnInit` restores the filter before the first render, so there is no flash of unfiltered content. */
-export const searchTextAtom = atomWithStorage<string>(STORAGE_KEY, '', undefined, { getOnInit: true });
 
 export const clearSearchAtom = atom(
     null,
